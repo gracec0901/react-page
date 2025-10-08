@@ -1,6 +1,7 @@
 # Portfolio Grace Clehane
 
 Grace Clehane's Portfolio for Interactive Media.
+Files for assignment 1 are in the 'src' folder under Pages
 
 Currently, two official plugins are available:
 
